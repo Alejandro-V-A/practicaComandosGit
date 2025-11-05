@@ -6,6 +6,8 @@ public class Calculadora {
 		// TODO Auto-generated method stub
 		
 		System.out.println("1. Suma");
+		
+		System.out.println("3. Multiplicación");
 	}
 
 }
